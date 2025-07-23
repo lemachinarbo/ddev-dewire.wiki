@@ -1,35 +1,33 @@
-# `dw-sshkeys-gen`
+_Generate personal and project SSH keys if they do not exist._
 
-Generate personal and project SSH keys if they do not exist.
 
-## Description
 
 Creates SSH key pairs for both personal use and project-specific deployment. Generates ed25519 keys with appropriate comments and stores them in the standard SSH directory.
 
-## Usage
+# Usage
 
 ```bash
 ddev dw-sshkeys-gen
 ```
 
-## Options
+# Options
 
 This command has no additional options (coming soon… or not).
 
-## What It Does
+# What It Does
 
 1. **Personal Key Generation**: Creates `~/.ssh/id_ed25519` for personal use
 2. **Project Key Generation**: Creates `~/.ssh/id_github` for deployment
 3. **Key Validation**: Checks for existing keys to avoid overwriting
 
-## Generated Keys
+# Generated Keys
 
-### Personal Key (`~/.ssh/id_ed25519`)
+## Personal Key (`~/.ssh/id_ed25519`)
 - Used for general GitHub authentication
 - Prompts for email address as comment
 - Standard personal SSH key
 
-### Project Key (`~/.ssh/id_github`)
+## Project Key (`~/.ssh/id_github`)
 - Used specifically for automated deployments
 - Labeled as "Deployment Key"
 - Project-specific authentication
