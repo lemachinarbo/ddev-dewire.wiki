@@ -14,7 +14,7 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 
 | Command | Description |
 | ------- | ----------- |
-| [`dw-config-split`](dw-config-split.md) | Split config.php into environment-specific files |
+| [`dw-config-split`](./dw-config-split.md) | Split config.php into environment-specific files |
 
 ## GitHub Integration Commands
 
