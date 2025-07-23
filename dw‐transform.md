@@ -1,10 +1,4 @@
-# `dw-transform`
-
-Update environment folder structure on the remote server.
-
-## Description
-
-Executes post-deployment transformations on the remote server using RockShell to create this structure:
+Update environment folder structure on the remote server, using RockShell, to create this structure:
 
 ```bash
 /path/to/your/site/
@@ -19,13 +13,13 @@ Executes post-deployment transformations on the remote server using RockShell to
 ```
 [Credits: baumrock.com](https://www.baumrock.com/en/processwire/modules/rockmigrations/docs/deploy/#prepare-the-server)
 
-## Usage
+# Usage
 
 ```bash
 ddev dw-transform [ENV] [--silent] [--lazy]
 ```
 
-## Options
+# Options
 
 | Flag       | Description                                 |
 | ---------- | ------------------------------------------- |
@@ -33,7 +27,7 @@ ddev dw-transform [ENV] [--silent] [--lazy]
 | `--silent` | Suppress output messages                    |
 | `--lazy`   | Skip confirmations and use lazy mode        |
 
-## What It Does
+# What It Does
 
-1. **Remote Transform**: Executes RockShell transform command on remote server
-2. **Permission Setting**: Updates file and directory permissions
+1. Executes RockShell transform command on remote server
+2. Updates file and directory permissions
