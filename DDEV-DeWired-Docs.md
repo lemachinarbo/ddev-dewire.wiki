@@ -6,7 +6,7 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 
 | Command | Description |
 | ------- | ----------- |
-| [`dewired`](dewired.md) | Main command that installs ProcessWire and sets up GitHub deployment workflows |
+| [`dewired`](dewired) | Main command that installs ProcessWire and sets up GitHub deployment workflows |
 | [`dw-install`](dw-install.md) | Install and bootstrap ProcessWire project |
 | [`dw-deploy`](dw-deploy.md) | Orchestrate all setup and deployment steps |
 
