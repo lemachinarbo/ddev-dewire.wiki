@@ -28,7 +28,7 @@ ddev dewired STAGING
 | `--lazy`   | Skip confirmations and auto-accept prompts     |
 | `--silent` | Suppress output messages                       |
 
-## What It Does
+# What It Does
 
 1. **Environment Validation**: Loads and validates environment configuration (uses ENV argument if provided).
 2. **ProcessWire Installation**: Runs `dw-install` with appropriate flags.
