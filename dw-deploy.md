@@ -1,5 +1,4 @@
-Orchestrates all setup and deployment steps for DeWired environments.
-***
+_Orchestrates all setup and deployment steps for DeWired environments._
 
 Guides you through the complete setup process for automated deployments (your [only job](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGo4bG5jNzVndnN6bHB0OGw2ZzV1Zmw0YzZ5MWFzNWo4eHl1dmk0ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l41lUJ1YoZB1lHVPG/giphy.gif) is to say yes or no). 
 
