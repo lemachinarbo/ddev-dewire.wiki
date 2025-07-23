@@ -1,18 +1,15 @@
-# `dw-sync`
+_Sync files to the selected environment's server using rsync._
 
-Sync files to the selected environment's server using rsync.
-
-## Description
 
 Deploys local files to remote server using rsync with environment-specific configuration. Handles configuration file management, safety checks, and deployment optimization.
 
-## Usage
+# Usage
 
 ```bash
 ddev dw-sync [ENV] [--silent] [--lazy]
 ```
 
-## Options
+# Options
 
 | Flag       | Description                                 |
 | ---------- | ------------------------------------------- |
@@ -20,23 +17,23 @@ ddev dw-sync [ENV] [--silent] [--lazy]
 | `--silent` | Suppress output messages                    |
 | `--lazy`   | Skip confirmations and auto-accept prompts |
 
-## What It Does
+# What It Does
 
-1. **Safety Verification**: Performs deployment path safety checks
-2. **Directory Validation**: Checks source directories exist
-3. **Htaccess Update**: Updates .htaccess for environment-specific rules
-4. **Config Management**: Backs up and prepares configuration files
-5. **Rsync Deployment**: Synchronizes files to remote server
-6. **Config Restoration**: Restores original configuration files
+1. Safety Verification: Performs deployment path safety checks
+2. Directory Validation: Checks source directories exist
+3. Htaccess Update: Updates .htaccess for environment-specific rules
+4. Config Management: Backs up and prepares configuration files
+5. Rsync Deployment: Synchronizes files to remote server
+6. Config Restoration: Restores original configuration files
 
 
-### Exclusions
+# Exclusions
 - `.env` file (sensitive environment variables)
 - `tmp_config_backup/` directory
 - Files listed in `.deployignore`
 
 
-## .deployignore
+# .deployignore
 
 The `.deployignore` file lets you specify files and directories to exclude from deployment when using `dw-sync`. It uses rsync's pattern matching rules:
 
@@ -56,7 +53,7 @@ Example:
 ```
 
 
-## Htaccess Management
+# Htaccess Management
 
 Updates the `.htaccess` file to set the correct `Options` directive for symlink handling, based on your environment configuration:
 
