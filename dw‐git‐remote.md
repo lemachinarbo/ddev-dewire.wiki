@@ -1,18 +1,16 @@
-# `dw-git-remote`
+_Initialize git remote and branch setup for GitHub repository._
 
-Initialize git remote and branch setup for GitHub repository.
 
-## Description
 
 Sets up git remote configuration and initializes repository structure for GitHub integration. Handles remote URL configuration, branch setup, and SSH authentication.
 
-## Usage
+# Usage
 
 ```bash
 ddev dw-git-remote [ENV] [--lazy] [--silent]
 ```
 
-## Options
+# Options
 
 | Flag       | Description                                 |
 | ---------- | ------------------------------------------- |
@@ -20,9 +18,10 @@ ddev dw-git-remote [ENV] [--lazy] [--silent]
 | `--lazy`   | Skip confirmations and auto-accept prompts  |
 | `--silent` | Suppress output messages                    |
 
-## What It Does
+# What It Does
 
-1. **Remote Setup**: Configures git remote origin with SSH URL
-3. **Branch Initialization**: Sets up main branch if missing
-4. **SSH Authentication**: Tests and configures SSH key authentication
-5. **Upstream Tracking**: Configures branch tracking relationships
+1. Remote Setup: Configures git remote origin with SSH URL
+2. Branch Initialization: Sets up main branch if missing
+3. SSH Authentication: Tests and configures SSH key authentication
+4. Upstream Tracking: Configures branch tracking relationships
+
