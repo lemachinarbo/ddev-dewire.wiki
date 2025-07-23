@@ -20,14 +20,14 @@ ddev dw-config-split [ENV] [--silent]
 
 # What It Does
 
-1. **Salt Generation**: Generates missing userAuthSalt and tableSalt if needed.
-2. **Backup Creation**: Creates backup of existing config files.
-3. **Deploy Config**: Creates `config-local-{env}.php` for target environment.
-3. **Local Config**: Creates `config-local.php` for development environment.
-5. **Main Config Update**: Removes database settings from main config.php.
-6. **Include Statement**: Adds require statement for config-local.php.
-7. **Comment Cleanup**: Removes comments from configuration files.
-8. **GitHub Upload**: Uploads generated salts to GitHub environment secrets.
+1. Salt Generation: Generates missing userAuthSalt and tableSalt if needed.
+2. Backup Creation: Creates backup of existing config files.
+3. Deploy Config: Creates `config-local-{env}.php` for target environment.
+4. Local Config: Creates `config-local.php` for development environment.
+5. Main Config Update: Removes database settings from main config.php.
+6. Include Statement: Adds require statement for config-local.php.
+7. Comment Cleanup: Removes comments from configuration files.
+8. GitHub Upload: Uploads generated salts to GitHub environment secrets.
 
 # Requirements
 
