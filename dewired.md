@@ -1,12 +1,10 @@
-# `dewired`
-
 Installs ProcessWire and sets up GitHub deployment workflows in one step.
 
-## Description
+# Description
 
 A convenience script that combines ProcessWire installation and GitHub deployment setup. This is the main command that orchestrates the entire setup process for automated deployments (and hopefully the only one you'll use).
 
-## Usage
+# Usage
 
 ```bash
 ddev dewired [ENV] [--lazy] [--silent]
@@ -22,7 +20,7 @@ or
 ddev dewired STAGING
 ```
 
-## Options
+# Options
 
 | Flag       | Description                                    |
 | ---------- | ---------------------------------------------- |
@@ -37,7 +35,7 @@ ddev dewired STAGING
 3. **GitHub Deployment Setup**: Runs `dw-deploy` in lazy mode for automated workflows, using the selected environment.
 
 
-## Requirements
+# Requirements
 
 - Bash 4+ (recommended for full compatibility)
 - GitHub CLI (`gh`) installed and authenticated
