@@ -1,6 +1,5 @@
-Split config.php into environment-specific configuration files.
+_Split config.php into environment-specific configuration files._
 
-# Description
 
 Separates ProcessWire configuration into a base config file and environment-specific overrides. Creates `config-local.php` for development and `config-local-{env}.php` for deployment environments.
 
