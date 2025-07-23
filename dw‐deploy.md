@@ -21,17 +21,17 @@ ddev dw-deploy [ENV] [--lazy] [--silent]
 # What It Does
 
 ## Requirements Check
-1. **Tools**: Checks Bash version and GitHub CLI
-2. **Environment**: Validates GitHub repo and SSH keys
-3. **SSH Keys**: Creates SSH keys if missing
+1. Tools: Checks Bash version and GitHub CLI
+2. Environment: Validates GitHub repo and SSH keys
+3. SSH Keys: Creates SSH keys if missing
 
 ## Setup Steps
-1. **Git Remote Setup**: Initializes repository and remote connections
-2. **SSH Key Installation**: Installs keys on target server for passwordless access
-3. **GitHub Actions Setup**: Configures repository secrets and variables
-4. **Workflow Generation**: Creates GitHub Actions workflow files
-5. **Config File Setup**: Splits configuration for environment-specific settings
-6. **File Synchronization**: Deploys files to target server
-7. **Database Import**: Imports local database to remote server
-8. **Transform**: Updates folder structure and permissions on remote server
+1. Git Remote Setup: Initializes repository and remote connections
+2. SSH Key Installation: Installs keys on target server for passwordless access
+3. GitHub Actions Setup: Configures repository secrets and variables
+4. Workflow Generation: Creates GitHub Actions workflow files
+5. Config File Setup: Splits configuration for environment-specific settings
+6. File Synchronization: Deploys files to target server
+7. Database Import: Imports local database to remote server
+8. Transform: Updates folder structure and permissions on remote server
 
