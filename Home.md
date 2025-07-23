@@ -2,8 +2,8 @@ DDEV DeWire is basically a collection of commands for automated ProcessWire depl
 
 # How-to Guides
 
-- How to [install Processwire](How-to-‐-Install-Processwire#installing-from-zero) from zero
-- How to [customize](How-to-‐-Install-Processwire#customizing-your-installation) the Processwire Installer
+- How to [install Processwire]((How-to)-Install-Processwire) from zero
+- How to [customize]((How-to)-Install-Processwire#customizing-your-installation) the Processwire Installer
 
 # Command Overview
 
