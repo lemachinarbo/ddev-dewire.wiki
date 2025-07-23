@@ -2,7 +2,7 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 
 # Command Overview
 
-## Main Commands
+## Main
 
 | Command | Description |
 | ------- | ----------- |
@@ -10,13 +10,13 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-install`](dw-install) | Install and bootstrap ProcessWire project |
 | [`dw-deploy`](dw-deploy) | Orchestrate all setup and deployment steps |
 
-## Configuration Commands
+## Config
 
 | Command | Description |
 | ------- | ----------- |
 | [`dw-config-split`](dw-config-split) | Split config.php into environment-specific files |
 
-## GitHub Integration Commands
+## GitHub Integration
 
 | Command | Description |
 | ------- | ----------- |
@@ -24,14 +24,14 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-gh-workflow`](dw-gh-workflow) | Generate GitHub Actions workflow files |
 | [`dw-git-remote`](dw-git-remote) | Initialize git remote and branch setup |
 
-## SSH Key Management Commands
+## SSH Key Management
 
 | Command | Description |
 | ------- | ----------- |
 | [`dw-sshkeys-gen`](dw-sshkeys-gen) | Generate SSH keys for deployment |
 | [`dw-sshkeys-install`](dw-sshkeys-install) | Install SSH keys on remote server |
 
-## Deployment Commands
+## Deployment
 
 | Command | Description |
 | ------- | ----------- |
@@ -39,7 +39,7 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-db-import`](dw-db-import) | Import database to remote server |
 | [`dw-transform`](dw-transform) | Update folder structure on remote server |
 
-## Utility Commands
+## Utility
 
 | Command | Description |
 | ------- | ----------- |
