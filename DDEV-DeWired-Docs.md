@@ -1,10 +1,8 @@
-# DDEV DeWired Docs
-
 DDEV DeWired is basically a collection of commands for automated ProcessWire deployment and development workflows.
 
-## Command Overview
+# Command Overview
 
-### Main Commands
+## Main Commands
 
 | Command | Description |
 | ------- | ----------- |
@@ -12,13 +10,13 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-install`](dw-install.md) | Install and bootstrap ProcessWire project |
 | [`dw-deploy`](dw-deploy.md) | Orchestrate all setup and deployment steps |
 
-### Configuration Commands
+## Configuration Commands
 
 | Command | Description |
 | ------- | ----------- |
 | [`dw-config-split`](dw-config-split.md) | Split config.php into environment-specific files |
 
-### GitHub Integration Commands
+## GitHub Integration Commands
 
 | Command | Description |
 | ------- | ----------- |
@@ -26,14 +24,14 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-gh-workflow`](dw-gh-workflow.md) | Generate GitHub Actions workflow files |
 | [`dw-git-remote`](dw-git-remote.md) | Initialize git remote and branch setup |
 
-### SSH Key Management Commands
+## SSH Key Management Commands
 
 | Command | Description |
 | ------- | ----------- |
 | [`dw-sshkeys-gen`](dw-sshkeys-gen.md) | Generate SSH keys for deployment |
 | [`dw-sshkeys-install`](dw-sshkeys-install.md) | Install SSH keys on remote server |
 
-### Deployment Commands
+## Deployment Commands
 
 | Command | Description |
 | ------- | ----------- |
@@ -41,14 +39,14 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 | [`dw-db-import`](dw-db-import.md) | Import database to remote server |
 | [`dw-transform`](dw-transform.md) | Update folder structure on remote server |
 
-### Utility Commands
+## Utility Commands
 
 | Command | Description |
 | ------- | ----------- |
 | [`rs`](rs.md) | Shorcut to Run RockShell commands in web container |
 
 
-## Coming soon (WIP)
+# Coming soon (WIP)
 
 - Environment template
 - How-to guides
