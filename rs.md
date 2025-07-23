@@ -1,12 +1,9 @@
-# `rs`
+_Run RockShell inside the web container._
 
-Run RockShell inside the web container.
-
-## Description
 
 Convenience "shorcut" for executing RockShell commands within the DDEV web container. 
 
-## Usage
+# Usage
 
 ```bash
 ddev rs [arguments]
@@ -15,7 +12,7 @@ ddev rs [arguments]
 > [!TIP]
 > To see the available commans just run `ddev rs`
 
-## Options
+# Options
 
 | Argument | Description |
 | -------- | ----------- |
