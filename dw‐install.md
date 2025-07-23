@@ -18,8 +18,8 @@ ddev dw-install [--silent] [--debug] [--no-restart]
 
 1. Variables loading: Reads configuration values from `.env` or uses installer defaults.
 2. DDEV Configuration: Updates DDEV config to use `public` docroot and `apache-fpm`.
-3.  DDEV Restart: Restarts DDEV (unless `--no-restart` is passed).
-4. File Initialization: Copies template files (`.gitignore`, `.env.example`, `composer.json`).
+3. DDEV Restart: Restarts DDEV (unless `--no-restart` is passed).
+4. File Initialization: Creates .gitignore, composer.json, and .env if it doesn't exist.
 5. Git Initialization: Sets up git repository if not already initialized.
 6. Composer: Installs Composer dependencies.
 7. RockShell: Adds RockShell submodule.
