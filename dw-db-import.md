@@ -20,8 +20,8 @@ ddev dw-db-import [ENV] [--silent]
 
 # What It Does
 
-1. **Variable Validation**: Checks required SSH and database variables
-2. **Import Execution**: Runs MySQL import on remote server
+1. Checks required SSH and database variables
+2. Runs MySQL import on remote server
 
 
 # Requirements
