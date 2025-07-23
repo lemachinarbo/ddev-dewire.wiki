@@ -1,4 +1,9 @@
-DDEV DeWired is basically a collection of commands for automated ProcessWire deployment and development workflows.
+DDEV DeWire is basically a collection of commands for automated ProcessWire deployment and development workflows.
+
+# How-to Guides
+
+- How to [install Processwire](How-to-‐-Install-Processwire#installing-from-zero) from zero
+- How to [customize](How-to-‐-Install-Processwire#customizing-your-installation) the Processwire Installer
 
 # Command Overview
 
@@ -48,5 +53,6 @@ DDEV DeWired is basically a collection of commands for automated ProcessWire dep
 
 **Coming soon (WIP)**
 
-- Environment template
-- How-to guides
+- Environment template detailed
+- Understanding the schema
+- .deployignore explained
